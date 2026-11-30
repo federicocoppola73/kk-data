@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/federicocoppola73/kk-data/schemas/daily-fact.schema.json",
+  "title": "Kit & Kick Daily Historical Fact Archive",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "status",
+    "locale",
+    "records"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "reviewed",
+        "published"
+      ]
+    },
+    "locale": {
+      "type": "string",
+      "enum": [
+        "it",
+        "en"
+      ]
+    },
+    "records": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "category",
+          "eventDate",
+          "title",
+          "description",
+          "source",
+          "image"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "category": {
+            "enum": [
+              "world-cup",
+              "club",
+              "players",
+              "matches",
+              "records"
+            ]
+          },
+          "eventDate": {
+            "type": "string",
+            "format": "date"
+          },
+          "title": {
+            "type": "object",
+            "required": [
+              "it",
+              "en"
+            ],
+            "properties": {
+              "it": {
+                "type": "string",
+                "minLength": 5
+              },
+              "en": {
+                "type": "string",
+                "minLength": 5
+              }
+            },
+            "additionalProperties": false
+          },
+          "description": {
+            "type": "object",
+            "required": [
+              "it",
+              "en"
+            ],
+            "properties": {
+              "it": {
+                "type": "string",
+                "minLength": 20
+              },
+              "en": {
+                "type": "string",
+                "minLength": 20
+              }
+            },
+            "additionalProperties": false
+          },
+          "source": {
+            "type": "object",
+            "required": [
+              "organization",
+              "url"
+            ],
+            "properties": {
+              "organization": {
+                "enum": [
+                  "FIFA",
+                  "UEFA",
+                  "Olympics",
+                  "National association",
+                  "Other"
+                ]
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              }
+            },
+            "additionalProperties": false
+          },
+          "image": {
+            "type": "object",
+            "required": [
+              "asset",
+              "rightsStatus"
+            ],
+            "properties": {
+              "asset": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rightsStatus": {
+                "enum": [
+                  "pending-review",
+                  "cleared",
+                  "not-required"
+                ]
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

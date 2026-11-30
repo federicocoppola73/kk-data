@@ -60,3 +60,12 @@ The JSON examples in this repository document the initial data contract. Automat
 - Original illustration paths are planned under `assets/stadiums/illustrations/`; no illustration files are included yet.
 - All records are disabled and remain draft. Opening years, capacities, notable events, official stadium names and home-team relationships require primary-source verification before production.
 - `schemas/stadium.schema.json` documents the initial dataset contract.
+
+
+## Daily historical football facts
+
+- `daily-facts/daily-football-facts.json` contains the first seven curated historical facts for the daily reward popup.
+- Each record includes its event date, Italian and English copy, category, and an official FIFA or UEFA source URL.
+- The archive is marked `draft`; the entries should be reviewed editorially before production.
+- Historical image assets are intentionally not embedded yet. Every image record is marked `pending-review`; obtain and document reuse rights, licence and attribution before adding a photo.
+- `schemas/daily-fact.schema.json` defines the archive contract and is registered in `content-manifest.json`.

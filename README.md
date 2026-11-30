@@ -60,3 +60,10 @@ The JSON examples in this repository document the initial data contract. Automat
 - Original illustration paths are planned under `assets/stadiums/illustrations/`; no illustration files are included yet.
 - All records are disabled and remain draft. Opening years, capacities, notable events, official stadium names and home-team relationships require primary-source verification before production.
 - `schemas/stadium.schema.json` documents the initial dataset contract.
+
+## Daily football history
+
+- `history/daily-facts.json` contains the initial curated bilingual archive used by the daily-reward feature.
+- Each record includes a stable ID, category, event date, Italian and English title/description, and an official FIFA or UEFA source URL.
+- `imageAsset` is intentionally `null` and `imageStatus` is `pending` until an image has a verified licence, attribution and permission status. Do not publish unreviewed third-party images in the app.
+- The current app keeps a TypeScript mirror in `kk-app/src/data/dailyFacts.ts`; keep both copies synchronised until a repeatable content import pipeline is added.

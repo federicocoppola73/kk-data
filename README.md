@@ -60,3 +60,9 @@ The JSON examples in this repository document the initial data contract. Automat
 - Original illustration paths are planned under `assets/stadiums/illustrations/`; no illustration files are included yet.
 - All records are disabled and remain draft. Opening years, capacities, notable events, official stadium names and home-team relationships require primary-source verification before production.
 - `schemas/stadium.schema.json` documents the initial dataset contract.
+
+
+## Wikidata players (generated)
+
+- `generated/wikidata-players/` holds about 13,500 footballers with their club careers, extracted from Wikidata (CC0) by the scripts in `kk-app/tools/wikidata`. See the README in that folder for the format.
+- The files are generated, not edited by hand, and are downloaded on demand by the app (versioned by `manifest.json`). Credit Wikidata in the app and in the privacy policy.

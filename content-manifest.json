@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "contentVersion": "0.6.0",
+  "contentVersion": "0.7.0",
   "defaultLocale": "en",
   "supportedLocales": [
     "it",
@@ -9,7 +9,7 @@
     "fr",
     "de"
   ],
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-02",
   "collections": {
     "players": "players/",
     "clubs": "clubs/",
@@ -20,6 +20,7 @@
     "clubIdStarter": "clubs/club-id-starter-12.json",
     "stadiumIdStarter": "stadiums/stadium-id-starter-30.json",
     "stadiumSchema": "schemas/stadium.schema.json",
-    "playerIdClues": "players/player-id-clues-starter-20.json"
+    "playerIdClues": "players/player-id-clues-starter-20.json",
+    "wikidataPlayers": "generated/wikidata-players/"
   }
 }

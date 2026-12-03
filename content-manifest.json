@@ -21,6 +21,7 @@
     "stadiumIdStarter": "stadiums/stadium-id-starter-30.json",
     "stadiumSchema": "schemas/stadium.schema.json",
     "playerIdClues": "players/player-id-clues-starter-20.json",
-    "wikidataPlayers": "generated/wikidata-players/"
+    "wikidataPlayers": "generated/wikidata-players/",
+    "wikidataCoaches": "generated/wikidata-coaches/"
   }
 }

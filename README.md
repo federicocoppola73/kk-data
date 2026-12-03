@@ -65,4 +65,5 @@ The JSON examples in this repository document the initial data contract. Automat
 ## Wikidata players (generated)
 
 - `generated/wikidata-players/` holds about 13,500 footballers with their club careers, extracted from Wikidata (CC0) by the scripts in `kk-app/tools/wikidata`. See the README in that folder for the format.
+- `generated/wikidata-coaches/` holds about 2,200 football managers with their club careers (same format as the players, files `allenatori-base.json` and `allenatori-esperti.json`), from Wikidata (CC0).
 - The files are generated, not edited by hand, and are downloaded on demand by the app (versioned by `manifest.json`). Credit Wikidata in the app and in the privacy policy.

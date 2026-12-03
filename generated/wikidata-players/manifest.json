@@ -1,5 +1,5 @@
 {
- "versione": "33bf339f7089",
+ "versione": "79953668c909",
  "creato": "2026-12-02",
  "fonte": "Wikidata (CC0 1.0), https://www.wikidata.org",
  "giocatori": {
@@ -22,6 +22,11 @@
    "nome": "giocatori-esperti.json",
    "byte": 1327408,
    "sha256": "23c81c2b027e874f63981ad819f0bad3f5ecc74897d92d4c7f4cd991956b4c50"
+  },
+  {
+   "nome": "bio.json",
+   "byte": 273020,
+   "sha256": "87c25f4460b95edbf28415f9f7ef2a1545ee6a624e98f9b960a4d7eec3ee8b9a"
   }
  ]
 }

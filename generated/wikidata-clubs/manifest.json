@@ -1,5 +1,5 @@
 {
- "versione": "b3b0046b9bbe",
+ "versione": "3a9e62348536",
  "creato": "2026-12-03",
  "fonte": "Wikidata (CC0 1.0), https://www.wikidata.org",
  "club": 490,
@@ -7,13 +7,13 @@
  "file": [
   {
    "nome": "clubs.json",
-   "byte": 68479,
-   "sha256": "725aa88610e68b49635077433ba287306ce7a2e54070d211eb87dc3ffd7f9db0"
+   "byte": 70335,
+   "sha256": "c4d53fa56b8b30826033e164b351cb0a9f91719d4dc04cedfaa34091b6a04b9a"
   },
   {
    "nome": "stadi.json",
-   "byte": 58323,
-   "sha256": "060629f265318e0c1dd26ac34d3173ee8a4a4e358f7a11d9d2014060fe98e7ad"
+   "byte": 60056,
+   "sha256": "e45178dededccbd5489c4ae9905152ee673fbb35bf6defcf66495b9553a8d0cd"
   }
  ]
 }

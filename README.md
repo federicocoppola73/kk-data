@@ -66,4 +66,5 @@ The JSON examples in this repository document the initial data contract. Automat
 
 - `generated/wikidata-players/` holds about 13,500 footballers with their club careers, extracted from Wikidata (CC0) by the scripts in `kk-app/tools/wikidata`. See the README in that folder for the format.
 - `generated/wikidata-coaches/` holds about 2,200 football managers with their club careers (same format as the players, files `allenatori-base.json` and `allenatori-esperti.json`), from Wikidata (CC0).
+- `generated/wikidata-clubs/` holds about 490 football clubs and 450 stadiums of the main European and American leagues (first and second divisions), each with all four quiz clues (clubs: founding year, colours, league, city; stadiums: opening year, capacity, league, city), from Wikidata (CC0). Files `clubs.json` and `stadi.json`.
 - The files are generated, not edited by hand, and are downloaded on demand by the app (versioned by `manifest.json`). Credit Wikidata in the app and in the privacy policy.

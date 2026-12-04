@@ -1,9 +1,9 @@
 {
- "versione": "34394ff9bd1d",
- "creato": "2026-12-03",
+ "versione": "2d155130c741",
+ "creato": "2026-12-04",
  "fonte": "Wikidata (CC0 1.0), https://www.wikidata.org",
  "club": 949,
- "stadi": 785,
+ "stadi": 832,
  "file": [
   {
    "nome": "clubs.json",
@@ -12,8 +12,8 @@
   },
   {
    "nome": "stadi.json",
-   "byte": 110948,
-   "sha256": "f68242d2ebe3513a6b82dd4b1cd4ee9962360ec20d8cd2b7f56cdb74b2e10929"
+   "byte": 117562,
+   "sha256": "aa9ec19d6404f1e5965ec1a4347382f01600f407e4c9344952fcc649b195067e"
   }
  ]
 }

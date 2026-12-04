@@ -1,14 +1,14 @@
 {
- "versione": "d657996e7b1a",
+ "versione": "c3383a0e5a00",
  "creato": "2026-12-04",
  "fonte": "Wikipedia (CC BY-SA 4.0), https://en.wikipedia.org, e Wikidata (CC0 1.0), https://www.wikidata.org",
  "edizioni": 194,
- "squadre": 176,
+ "squadre": 177,
  "file": [
   {
    "nome": "competizioni.json",
-   "byte": 143426,
-   "sha256": "d657996e7b1a3162b8098959257900e951f8ab7aaece3f7a319979f2e67cb83a"
+   "byte": 193364,
+   "sha256": "c3383a0e5a005524157aaaf99600c554177ec98f6fbc7294cb896badfc1ba54b"
   }
  ]
 }

@@ -2071,6 +2071,24 @@
    }
   },
   {
+   "year": 1952,
+   "md": "05-03",
+   "title": {
+    "it": "La FA Cup al Newcastle",
+    "en": "Newcastle win the FA Cup",
+    "es": "La FA Cup para el Newcastle",
+    "fr": "La FA Cup pour Newcastle",
+    "de": "Newcastle gewinnt den FA Cup"
+   },
+   "text": {
+    "it": "A Wembley il Newcastle batte 1-0 l’Arsenal, con un colpo di testa di George Robledo, e vince la seconda FA Cup consecutiva.",
+    "en": "At Wembley Newcastle beat Arsenal 1-0 with a George Robledo header, retaining the FA Cup.",
+    "es": "En Wembley el Newcastle vence 1-0 al Arsenal con un cabezazo de George Robledo y conserva la FA Cup.",
+    "fr": "À Wembley, Newcastle bat Arsenal 1-0 sur une tête de George Robledo et conserve la FA Cup.",
+    "de": "In Wembley schlägt Newcastle Arsenal durch einen Kopfball von George Robledo 1:0 und verteidigt den FA Cup."
+   }
+  },
+  {
    "year": 1949,
    "md": "05-04",
    "title": {
@@ -2428,6 +2446,24 @@
     "es": "En Múnich termina 1-1 con el Bayern: marca Müller y Drogba empata en el minuto 88. El Chelsea gana 4-3 en los penaltis.",
     "fr": "À Munich, c’est 1-1 contre le Bayern : Müller marque, Drogba égalise à la 88e. Chelsea s’impose 4-3 aux tirs au but.",
     "de": "In München endet es 1:1 gegen Bayern: Müller trifft, Drogba gleicht in der 88. Minute aus. Chelsea gewinnt im Elfmeterschießen 4:3."
+   }
+  },
+  {
+   "year": 1992,
+   "md": "05-20",
+   "title": {
+    "it": "La prima Coppa dei Campioni del Barça",
+    "en": "Barça’s first European Cup",
+    "es": "La primera Copa de Europa del Barça",
+    "fr": "La première Coupe d’Europe du Barça",
+    "de": "Barças erster Europapokal"
+   },
+   "text": {
+    "it": "A Wembley il Barcellona batte 1-0 la Sampdoria ai supplementari con una punizione di Ronald Koeman: primo titolo europeo del club.",
+    "en": "At Wembley Barcelona beat Sampdoria 1-0 after extra time with a Ronald Koeman free kick, the club’s first European title.",
+    "es": "En Wembley el Barcelona vence 1-0 a la Sampdoria en la prórroga con una falta de Ronald Koeman: primer título europeo del club.",
+    "fr": "À Wembley, Barcelone bat la Sampdoria 1-0 après prolongation sur un coup franc de Ronald Koeman : premier titre européen du club.",
+    "de": "In Wembley schlägt Barcelona Sampdoria nach Verlängerung durch einen Freistoß von Ronald Koeman 1:0, der erste Europatitel des Klubs."
    }
   },
   {
@@ -3349,6 +3385,42 @@
    }
   },
   {
+   "year": 1996,
+   "md": "06-30",
+   "title": {
+    "it": "Il golden gol di Bierhoff",
+    "en": "Bierhoff’s golden goal",
+    "es": "El gol de oro de Bierhoff",
+    "fr": "Le golden goal de Bierhoff",
+    "de": "Bierhoffs Golden Goal"
+   },
+   "text": {
+    "it": "A Wembley la Germania batte 2-1 la Repubblica Ceca nella finale di Euro 96 con il primo golden goal in una finale di un grande torneo.",
+    "en": "At Wembley Germany beat the Czech Republic 2-1 in the Euro 96 final with the first golden goal to decide a major tournament final.",
+    "es": "En Wembley Alemania vence 2-1 a la República Checa en la final de la Eurocopa 96 con el primer gol de oro en una final de un gran torneo.",
+    "fr": "À Wembley, l’Allemagne bat la République tchèque 2-1 en finale de l’Euro 96 avec le premier golden goal d’une finale de grand tournoi.",
+    "de": "In Wembley schlägt Deutschland Tschechien im EM-Finale 1996 mit 2:1, durch das erste Golden Goal in einem großen Turnierfinale."
+   }
+  },
+  {
+   "year": 2012,
+   "md": "07-01",
+   "title": {
+    "it": "La Spagna fa il tris",
+    "en": "Spain make it three",
+    "es": "España hace el triplete",
+    "fr": "L’Espagne réalise le triplé",
+    "de": "Spanien macht das Triple perfekt"
+   },
+   "text": {
+    "it": "A Kiev la Spagna batte 4-0 l’Italia nella finale di Euro 2012: è il terzo grande torneo consecutivo vinto, dopo Euro 2008 e il Mondiale 2010.",
+    "en": "In Kyiv Spain beat Italy 4-0 in the Euro 2012 final, a third major tournament in a row after Euro 2008 and the 2010 World Cup.",
+    "es": "En Kiev España vence 4-0 a Italia en la final de la Eurocopa 2012: tercer gran torneo seguido, tras la Eurocopa 2008 y el Mundial 2010.",
+    "fr": "À Kiev, l’Espagne bat l’Italie 4-0 en finale de l’Euro 2012 : troisième grand tournoi d’affilée, après l’Euro 2008 et le Mondial 2010.",
+    "de": "In Kiew schlägt Spanien Italien im EM-Finale 2012 mit 4:0, der dritte große Titel in Folge nach der EM 2008 und der WM 2010."
+   }
+  },
+  {
    "year": 2000,
    "md": "07-02",
    "title": {
@@ -3724,6 +3796,24 @@
     "es": "El 17 de julio de 1994 en Pasadena la final del Mundial entre Brasil e Italia termina 0-0. Se decide en los penaltis: Brasil gana 3-2 tras el fallo de Roberto Baggio.",
     "fr": "Le 17 juillet 1994 à Pasadena, la finale de la Coupe du monde entre le Brésil et l’Italie se termine sur 0-0. Aux tirs au but, le Brésil gagne 3-2 après le tir raté de Roberto Baggio.",
     "de": "Am 17. Juli 1994 endet das WM-Finale zwischen Brasilien und Italien in Pasadena 0:0. Im Elfmeterschießen gewinnt Brasilien mit 3:2, nachdem Roberto Baggio verschossen hat."
+   }
+  },
+  {
+   "year": 1930,
+   "md": "07-18",
+   "title": {
+    "it": "Inaugurato l’Estadio Centenario",
+    "en": "The Estadio Centenario opens",
+    "es": "Se inaugura el Estadio Centenario",
+    "fr": "Inauguration de l’Estadio Centenario",
+    "de": "Das Estadio Centenario wird eröffnet"
+   },
+   "text": {
+    "it": "A Montevideo l’Uruguay batte 1-0 il Perù nella partita inaugurale dello stadio costruito per il primo Mondiale.",
+    "en": "In Montevideo Uruguay beat Peru 1-0 in the opening match of the stadium built for the first World Cup.",
+    "es": "En Montevideo Uruguay vence 1-0 a Perú en el partido inaugural del estadio construido para el primer Mundial.",
+    "fr": "À Montevideo, l’Uruguay bat le Pérou 1-0 lors du match inaugural du stade construit pour la première Coupe du monde.",
+    "de": "In Montevideo schlägt Uruguay Peru 1:0 im Eröffnungsspiel des für die erste WM gebauten Stadions."
    }
   },
   {

@@ -1603,6 +1603,24 @@
    }
   },
   {
+   "year": 1905,
+   "md": "04-03",
+   "title": {
+    "it": "Nasce il Boca Juniors",
+    "en": "Boca Juniors are founded",
+    "es": "Nace Boca Juniors",
+    "fr": "Naissance de Boca Juniors",
+    "de": "Boca Juniors wird gegründet"
+   },
+   "text": {
+    "it": "Nel quartiere portuale di La Boca, a Buenos Aires, viene fondato il club che diventerà uno dei più amati d’Argentina.",
+    "en": "In the port district of La Boca, Buenos Aires, the club that will become one of Argentina’s best loved is founded.",
+    "es": "En el barrio portuario de La Boca, en Buenos Aires, se funda el club que será uno de los más queridos de Argentina.",
+    "fr": "Dans le quartier portuaire de La Boca, à Buenos Aires, est fondé le club qui deviendra l’un des plus aimés d’Argentine.",
+    "de": "Im Hafenviertel La Boca in Buenos Aires entsteht der Klub, der einer der beliebtesten Argentiniens wird."
+   }
+  },
+  {
    "year": 1953,
    "md": "04-04",
    "title": {
@@ -1639,6 +1657,24 @@
    }
   },
   {
+   "year": 1908,
+   "md": "04-05",
+   "title": {
+    "it": "Il primo match della Germania",
+    "en": "Germany’s first international",
+    "es": "El primer partido de Alemania",
+    "fr": "Le premier match de l’Allemagne",
+    "de": "Deutschlands erstes Länderspiel"
+   },
+   "text": {
+    "it": "A Basilea la nazionale tedesca esordisce contro la Svizzera e perde 5-3.",
+    "en": "In Basel the German national team make their debut against Switzerland and lose 5-3.",
+    "es": "En Basilea la selección alemana debuta ante Suiza y pierde 5-3.",
+    "fr": "À Bâle, l’équipe d’Allemagne fait ses débuts face à la Suisse et s’incline 5-3.",
+    "de": "In Basel debütiert die deutsche Nationalmannschaft gegen die Schweiz und verliert 3:5."
+   }
+  },
+  {
    "year": 2010,
    "md": "04-06",
    "title": {
@@ -1654,6 +1690,24 @@
     "es": "En el Camp Nou el Barcelona gana 4-1 al Arsenal en los cuartos de la Champions y Lionel Messi marca los cuatro.",
     "fr": "Au Camp Nou, Barcelone bat Arsenal 4-1 en quart de finale de Ligue des champions et Lionel Messi marque les quatre buts.",
     "de": "Im Camp Nou schlägt Barcelona Arsenal im Champions-League-Viertelfinale 4:1, und Lionel Messi erzielt alle vier Tore."
+   }
+  },
+  {
+   "year": 1895,
+   "md": "04-07",
+   "title": {
+    "it": "Nasce la federazione svizzera",
+    "en": "The Swiss FA is founded",
+    "es": "Nace la federación suiza",
+    "fr": "Naissance de la fédération suisse",
+    "de": "Der Schweizer Verband entsteht"
+   },
+   "text": {
+    "it": "A Olten sette club fondano l’associazione che diventerà la Swiss Football Association.",
+    "en": "In Olten seven clubs found the body that will become the Swiss Football Association.",
+    "es": "En Olten siete clubes fundan la asociación que será la Swiss Football Association.",
+    "fr": "À Olten, sept clubs fondent l’organisation qui deviendra la Swiss Football Association.",
+    "de": "In Olten gründen sieben Klubs den Verband, aus dem die Swiss Football Association wird."
    }
   },
   {
@@ -1693,6 +1747,42 @@
    }
   },
   {
+   "year": 1906,
+   "md": "04-11",
+   "title": {
+    "it": "Nasce Renato Cesarini",
+    "en": "Renato Cesarini is born",
+    "es": "Nace Renato Cesarini",
+    "fr": "Naissance de Renato Cesarini",
+    "de": "Renato Cesarini wird geboren"
+   },
+   "text": {
+    "it": "Nato a Senigallia, gioca in Argentina e in Italia con Chacarita, River Plate e Juventus: da lui prende il nome la «zona Cesarini».",
+    "en": "Born in Senigaglia, he plays in Argentina and Italy for Chacarita, River Plate and Juventus; the Italian «zona Cesarini», for late goals, is named after him.",
+    "es": "Nacido en Senigallia, juega en Argentina e Italia con Chacarita, River Plate y Juventus: de él viene la «zona Cesarini», para los goles en el último minuto.",
+    "fr": "Né à Senigallia, il joue en Argentine et en Italie à Chacarita, River Plate et à la Juventus : la «zone Cesarini», pour les buts tardifs, porte son nom.",
+    "de": "Der in Senigallia Geborene spielt für Chacarita, River Plate und Juventus; nach ihm ist die «Zona Cesarini» für späte Tore benannt."
+   }
+  },
+  {
+   "year": 1912,
+   "md": "04-14",
+   "title": {
+    "it": "Nasce il Santos",
+    "en": "Santos are founded",
+    "es": "Nace el Santos",
+    "fr": "Naissance de Santos",
+    "de": "Der FC Santos wird gegründet"
+   },
+   "text": {
+    "it": "Nella città portuale dello Stato di San Paolo viene fondato il club che diventerà famoso grazie a Pelé.",
+    "en": "In the port city of the state of São Paulo the club that will become famous thanks to Pelé is founded.",
+    "es": "En la ciudad portuaria del estado de São Paulo se funda el club que será famoso gracias a Pelé.",
+    "fr": "Dans la ville portuaire de l’État de São Paulo est fondé le club que Pelé rendra célèbre.",
+    "de": "In der Hafenstadt im Bundesstaat São Paulo entsteht der Klub, den Pelé berühmt machen wird."
+   }
+  },
+  {
    "year": 1989,
    "md": "04-15",
    "title": {
@@ -1711,6 +1801,132 @@
    }
   },
   {
+   "year": 1899,
+   "md": "04-16",
+   "title": {
+    "it": "Il secondo scudetto del Genoa",
+    "en": "Genoa’s second title",
+    "es": "El segundo título del Génova",
+    "fr": "Le deuxième titre du Genoa",
+    "de": "Genuas zweiter Titel"
+   },
+   "text": {
+    "it": "A Ponte Carrega il Genoa batte 3-1 l’Internazionale di Torino e vince il suo secondo titolo italiano.",
+    "en": "At Ponte Carrega Genoa beat Internazionale Torino 3-1 to win their second Italian championship.",
+    "es": "En Ponte Carrega el Génova vence 3-1 al Internazionale de Turín y gana su segundo campeonato italiano.",
+    "fr": "À Ponte Carrega, le Genoa bat l’Internazionale de Turin 3-1 et remporte son deuxième titre italien.",
+    "de": "In Ponte Carrega schlägt Genua Internazionale Turin 3:1 und gewinnt die zweite italienische Meisterschaft."
+   }
+  },
+  {
+   "year": 1888,
+   "md": "04-17",
+   "title": {
+    "it": "Nasce la Football League",
+    "en": "The Football League is formed",
+    "es": "Nace la Football League",
+    "fr": "Naissance de la Football League",
+    "de": "Die Football League entsteht"
+   },
+   "text": {
+    "it": "In una riunione a Manchester viene fondata la prima lega calcistica con partite di andata e ritorno: dodici club, primo campionato a settembre.",
+    "en": "At a meeting in Manchester the first league with home-and-away fixtures is founded: twelve clubs, with the first season starting in September.",
+    "es": "En una reunión en Mánchester se funda la primera liga con partidos de ida y vuelta: doce clubes y primera temporada en septiembre.",
+    "fr": "Lors d’une réunion à Manchester est fondée la première ligue avec matchs aller-retour : douze clubs, première saison en septembre.",
+    "de": "Bei einem Treffen in Manchester wird die erste Liga mit Hin- und Rückspielen gegründet: zwölf Klubs, erste Saison ab September."
+   }
+  },
+  {
+   "year": 1879,
+   "md": "04-19",
+   "title": {
+    "it": "Nasce il San Gallo",
+    "en": "St. Gallen are founded",
+    "es": "Nace el St. Gallen",
+    "fr": "Naissance de Saint-Gall",
+    "de": "Der FC St. Gallen wird gegründet"
+   },
+   "text": {
+    "it": "Nella città svizzera viene fondato l’FC St. Gallen, considerato il club più antico ancora attivo del paese.",
+    "en": "FC St. Gallen is founded in the Swiss city, regarded as the oldest club still existing in the country.",
+    "es": "En la ciudad suiza se funda el FC St. Gallen, considerado el club más antiguo aún existente del país.",
+    "fr": "Le FC St. Gallen est fondé dans la ville suisse : c’est considéré comme le plus ancien club encore existant du pays.",
+    "de": "In der Schweizer Stadt entsteht der FC St. Gallen, der als ältester noch bestehender Klub des Landes gilt."
+   }
+  },
+  {
+   "year": 1901,
+   "md": "04-20",
+   "title": {
+    "it": "La finale di FA Cup supera i 100.000",
+    "en": "An FA Cup final passes 100,000",
+    "es": "La final de la FA Cup supera los 100.000",
+    "fr": "Une finale de FA Cup dépasse les 100 000",
+    "de": "Ein FA-Cup-Finale über 100.000"
+   },
+   "text": {
+    "it": "A Crystal Palace Tottenham e Sheffield United pareggiano 2-2 davanti a 110.820 spettatori: poi vincono gli Spurs.",
+    "en": "At Crystal Palace Tottenham and Sheffield United draw 2-2 in front of 110,820; Spurs win the replay.",
+    "es": "En Crystal Palace el Tottenham y el Sheffield United empatan 2-2 ante 110.820 espectadores; los Spurs ganarán la repetición.",
+    "fr": "À Crystal Palace, Tottenham et Sheffield United font 2-2 devant 110 820 spectateurs ; les Spurs gagneront le match rejoué.",
+    "de": "Im Crystal Palace trennen sich Tottenham und Sheffield United 2:2 vor 110.820 Zuschauern; im Wiederholungsspiel siegen die Spurs."
+   }
+  },
+  {
+   "year": 1908,
+   "md": "04-21",
+   "title": {
+    "it": "Nasce il Víkingur Reykjavík",
+    "en": "Víkingur Reykjavík are founded",
+    "es": "Nace el Víkingur Reykjavík",
+    "fr": "Naissance de Víkingur Reykjavík",
+    "de": "Víkingur Reykjavík wird gegründet"
+   },
+   "text": {
+    "it": "Nella capitale islandese viene fondato uno dei club storici del calcio nazionale.",
+    "en": "One of the historic clubs of Icelandic football is founded in the capital.",
+    "es": "En la capital islandesa se funda uno de los clubes históricos del fútbol del país.",
+    "fr": "Dans la capitale islandaise est fondé l’un des clubs historiques du football national.",
+    "de": "In der isländischen Hauptstadt entsteht einer der traditionsreichen Klubs des Landes."
+   }
+  },
+  {
+   "year": 1904,
+   "md": "04-23",
+   "title": {
+    "it": "La prima FA Cup del Manchester City",
+    "en": "Manchester City’s first FA Cup",
+    "es": "La primera FA Cup del Manchester City",
+    "fr": "La première FA Cup de Manchester City",
+    "de": "Manchester Citys erster FA Cup"
+   },
+   "text": {
+    "it": "Al Crystal Palace il City batte 1-0 il Bolton con un gol di Billy Meredith: è il primo grande trofeo del club.",
+    "en": "At Crystal Palace City beat Bolton 1-0 with a Billy Meredith goal, the club’s first major trophy.",
+    "es": "En Crystal Palace el City vence 1-0 al Bolton con un gol de Billy Meredith: es el primer gran título del club.",
+    "fr": "À Crystal Palace, City bat Bolton 1-0 sur un but de Billy Meredith : c’est le premier grand trophée du club.",
+    "de": "Im Crystal Palace schlägt City Bolton durch ein Tor von Billy Meredith 1:0, der erste große Titel des Klubs."
+   }
+  },
+  {
+   "year": 1947,
+   "md": "04-25",
+   "title": {
+    "it": "Nasce Johan Cruyff",
+    "en": "Johan Cruyff is born",
+    "es": "Nace Johan Cruyff",
+    "fr": "Naissance de Johan Cruyff",
+    "de": "Johan Cruyff wird geboren"
+   },
+   "text": {
+    "it": "Ad Amsterdam nasce il campione di Ajax, Barcellona e Olanda che cambierà il modo di giocare a calcio.",
+    "en": "In Amsterdam is born the star of Ajax, Barcelona and the Netherlands who will change the way football is played.",
+    "es": "En Ámsterdam nace la estrella del Ajax, del Barcelona y de Países Bajos que cambiará la forma de jugar al fútbol.",
+    "fr": "À Amsterdam naît la star de l’Ajax, du Barça et des Pays-Bas qui changera la façon de jouer au football.",
+    "de": "In Amsterdam kommt der Star von Ajax, Barcelona und der Niederlande zur Welt, der das Fußballspiel verändern wird."
+   }
+  },
+  {
    "year": 1930,
    "md": "04-26",
    "title": {
@@ -1726,6 +1942,42 @@
     "es": "En Wembley los Gunners vencen 2-0 al Huddersfield: empieza la gran tradición ganadora del club.",
     "fr": "À Wembley, les Gunners battent Huddersfield 2-0 : début de la grande tradition victorieuse du club.",
     "de": "In Wembley schlagen die Gunners Huddersfield 2:0, der Beginn der großen Siegestradition des Klubs."
+   }
+  },
+  {
+   "year": 1923,
+   "md": "04-28",
+   "title": {
+    "it": "Si inaugura il primo Wembley",
+    "en": "The first Wembley opens",
+    "es": "Se inaugura el primer Wembley",
+    "fr": "Inauguration du premier Wembley",
+    "de": "Das erste Wembley wird eröffnet"
+   },
+   "text": {
+    "it": "Nella finale di FA Cup il Bolton batte 2-0 il West Ham davanti a una folla enorme; David Jack segna il primo gol dello stadio.",
+    "en": "In the FA Cup final Bolton beat West Ham 2-0 in front of a vast crowd; David Jack scores the stadium’s first goal.",
+    "es": "En la final de la FA Cup el Bolton vence 2-0 al West Ham ante una multitud enorme; David Jack marca el primer gol del estadio.",
+    "fr": "En finale de FA Cup, Bolton bat West Ham 2-0 devant une foule énorme ; David Jack marque le premier but du stade.",
+    "de": "Im FA-Cup-Finale schlägt Bolton West Ham vor riesiger Kulisse 2:0; David Jack erzielt das erste Tor des Stadions."
+   }
+  },
+  {
+   "year": 1950,
+   "md": "04-29",
+   "title": {
+    "it": "La terza FA Cup dell’Arsenal",
+    "en": "Arsenal’s third FA Cup",
+    "es": "La tercera FA Cup del Arsenal",
+    "fr": "La troisième FA Cup d’Arsenal",
+    "de": "Arsenals dritter FA Cup"
+   },
+   "text": {
+    "it": "A Wembley i Gunners battono 2-0 il Liverpool con una doppietta di Reg Lewis.",
+    "en": "At Wembley the Gunners beat Liverpool 2-0 with two goals from Reg Lewis.",
+    "es": "En Wembley los Gunners vencen 2-0 al Liverpool con dos goles de Reg Lewis.",
+    "fr": "À Wembley, les Gunners battent Liverpool 2-0 avec un doublé de Reg Lewis.",
+    "de": "In Wembley schlagen die Gunners Liverpool durch zwei Tore von Reg Lewis 2:0."
    }
   },
   {
@@ -1762,6 +2014,24 @@
     "es": "El Liverpool juega su último partido con la Kop sin asientos, tras las nuevas normas de seguridad posteriores a Hillsborough.",
     "fr": "Liverpool joue son dernier match avec la Kop debout, après les nouvelles règles de sécurité nées de Hillsborough.",
     "de": "Liverpool bestreitet das letzte Spiel mit Stehplätzen auf der Kop, nach den Sicherheitsregeln infolge von Hillsborough."
+   }
+  },
+  {
+   "year": 1904,
+   "md": "05-01",
+   "title": {
+    "it": "Belgio-Francia, prima volta",
+    "en": "Belgium v France, the first time",
+    "es": "Bélgica-Francia, la primera vez",
+    "fr": "Belgique-France, la première",
+    "de": "Belgien gegen Frankreich, das erste Mal"
+   },
+   "text": {
+    "it": "A Bruxelles le due nazionali giocano la loro prima partita ufficiale e pareggiano 3-3, pochi giorni prima della nascita della FIFA.",
+    "en": "In Brussels the two national teams play their first official match and draw 3-3, weeks before FIFA is founded.",
+    "es": "En Bruselas las dos selecciones juegan su primer partido oficial y empatan 3-3, pocas semanas antes del nacimiento de la FIFA.",
+    "fr": "À Bruxelles, les deux sélections disputent leur premier match officiel et font 3-3, quelques semaines avant la création de la FIFA.",
+    "de": "In Brüssel bestreiten beide Nationalteams ihr erstes offizielles Spiel und trennen sich 3:3, wenige Wochen vor der FIFA-Gründung."
    }
   },
   {
@@ -1855,6 +2125,60 @@
    }
   },
   {
+   "year": 1961,
+   "md": "05-06",
+   "title": {
+    "it": "Il Double del Tottenham",
+    "en": "Tottenham complete the Double",
+    "es": "El Doblete del Tottenham",
+    "fr": "Le doublé de Tottenham",
+    "de": "Tottenhams Double"
+   },
+   "text": {
+    "it": "Gli Spurs battono 2-0 il Leicester nella finale di FA Cup e sono la prima squadra inglese del Novecento a vincere campionato e coppa.",
+    "en": "Spurs beat Leicester 2-0 in the FA Cup final and become the first English side of the 20th century to win league and cup.",
+    "es": "Los Spurs vencen 2-0 al Leicester en la final de la FA Cup y son el primer equipo inglés del siglo XX en ganar liga y copa.",
+    "fr": "Les Spurs battent Leicester 2-0 en finale de FA Cup et deviennent la première équipe anglaise du XXe siècle à gagner championnat et coupe.",
+    "de": "Die Spurs schlagen Leicester im FA-Cup-Finale 2:0 und gewinnen als erstes englisches Team des 20. Jahrhunderts Liga und Pokal."
+   }
+  },
+  {
+   "year": 2002,
+   "md": "05-08",
+   "title": {
+    "it": "Il Feyenoord vince la Coppa UEFA",
+    "en": "Feyenoord win the UEFA Cup",
+    "es": "El Feyenoord gana la Copa de la UEFA",
+    "fr": "Feyenoord remporte la Coupe UEFA",
+    "de": "Feyenoord gewinnt den UEFA-Pokal"
+   },
+   "text": {
+    "it": "A Rotterdam batte 3-2 il Borussia Dortmund: doppietta di van Hooijdonk e gol di Tomasson.",
+    "en": "In Rotterdam they beat Borussia Dortmund 3-2, with two goals from van Hooijdonk and one from Tomasson.",
+    "es": "En Róterdam vence 3-2 al Borussia Dortmund, con dos goles de van Hooijdonk y uno de Tomasson.",
+    "fr": "À Rotterdam, il bat le Borussia Dortmund 3-2, avec un doublé de van Hooijdonk et un but de Tomasson.",
+    "de": "In Rotterdam schlägt Feyenoord Borussia Dortmund 3:2, mit zwei Toren von van Hooijdonk und einem von Tomasson."
+   }
+  },
+  {
+   "year": 1951,
+   "md": "05-09",
+   "title": {
+    "it": "Inghilterra-Argentina a Wembley",
+    "en": "England v Argentina at Wembley",
+    "es": "Inglaterra-Argentina en Wembley",
+    "fr": "Angleterre-Argentine à Wembley",
+    "de": "England gegen Argentinien in Wembley"
+   },
+   "text": {
+    "it": "La prima sfida tra le due nazionali finisce 2-1 per gli inglesi, con gol di Mortensen e Milburn.",
+    "en": "The first meeting between the two nations ends 2-1 to England, with goals from Mortensen and Milburn.",
+    "es": "El primer duelo entre ambas selecciones termina 2-1 para los ingleses, con goles de Mortensen y Milburn.",
+    "fr": "Le premier duel entre les deux sélections se termine par un 2-1 pour les Anglais, avec des buts de Mortensen et Milburn.",
+    "de": "Das erste Duell der beiden Nationen endet 2:1 für England, mit Toren von Mortensen und Milburn."
+   }
+  },
+  {
    "year": 1978,
    "md": "05-10",
    "title": {
@@ -1888,6 +2212,24 @@
     "es": "En el último minuto de la prórroga, Nayim bate a Seaman con un globo desde muy lejos y da la Recopa al Zaragoza.",
     "fr": "À la dernière minute de la prolongation, Nayim lobe Seaman de très loin et offre la Coupe des coupes à Saragosse.",
     "de": "In der letzten Minute der Verlängerung überhebt Nayim Seaman aus großer Distanz und beschert Saragossa den Pokalsiegercup."
+   }
+  },
+  {
+   "year": 1985,
+   "md": "05-11",
+   "title": {
+    "it": "La tragedia di Valley Parade",
+    "en": "The Valley Parade fire",
+    "es": "La tragedia de Valley Parade",
+    "fr": "La tragédie de Valley Parade",
+    "de": "Das Unglück von Valley Parade"
+   },
+   "text": {
+    "it": "Durante Bradford City-Lincoln City un incendio distrugge la tribuna principale: 56 morti, e in Gran Bretagna cambiano le norme sulla sicurezza degli stadi.",
+    "en": "During Bradford City v Lincoln City a fire destroys the main stand: 56 people die and stadium safety rules in Britain change.",
+    "es": "Durante el Bradford City-Lincoln City un incendio destruye la tribuna principal: 56 muertos y cambian las normas de seguridad de los estadios británicos.",
+    "fr": "Pendant Bradford City-Lincoln City, un incendie détruit la tribune principale : 56 morts, et les règles de sécurité des stades britanniques changent.",
+    "de": "Beim Spiel Bradford City gegen Lincoln City zerstört ein Brand die Haupttribüne: 56 Tote, und die Sicherheitsregeln britischer Stadien ändern sich."
    }
   },
   {
@@ -1999,6 +2341,24 @@
    }
   },
   {
+   "year": 2000,
+   "md": "05-17",
+   "title": {
+    "it": "Il Galatasaray vince la Coppa UEFA",
+    "en": "Galatasaray win the UEFA Cup",
+    "es": "El Galatasaray gana la Copa de la UEFA",
+    "fr": "Galatasaray remporte la Coupe UEFA",
+    "de": "Galatasaray gewinnt den UEFA-Pokal"
+   },
+   "text": {
+    "it": "A Copenaghen, dopo lo 0-0 con l’Arsenal anche ai supplementari, i turchi vincono ai rigori: primo grande trofeo europeo del calcio turco.",
+    "en": "In Copenhagen, after a 0-0 draw with Arsenal even after extra time, the Turks win on penalties, a first major European trophy for Turkish football.",
+    "es": "En Copenhague, tras el 0-0 con el Arsenal también en la prórroga, los turcos ganan en los penaltis: primer gran título europeo del fútbol turco.",
+    "fr": "À Copenhague, après un 0-0 contre Arsenal y compris en prolongation, les Turcs s’imposent aux tirs au but : premier grand trophée européen du football turc.",
+    "de": "In Kopenhagen siegen die Türken nach einem 0:0 gegen Arsenal auch nach Verlängerung im Elfmeterschießen, der erste große Europatitel des türkischen Fußballs."
+   }
+  },
+  {
    "year": 1960,
    "md": "05-18",
    "title": {
@@ -2053,6 +2413,24 @@
    }
   },
   {
+   "year": 2012,
+   "md": "05-19",
+   "title": {
+    "it": "La prima Champions del Chelsea",
+    "en": "Chelsea’s first Champions League",
+    "es": "La primera Champions del Chelsea",
+    "fr": "La première Ligue des champions de Chelsea",
+    "de": "Chelseas erste Champions League"
+   },
+   "text": {
+    "it": "A Monaco finisce 1-1 con il Bayern: Müller segna, Drogba pareggia all’88’. Ai rigori vincono i londinesi, 4-3.",
+    "en": "In Munich it ends 1-1 with Bayern: Müller scores, Drogba equalises in the 88th minute. Chelsea win 4-3 on penalties.",
+    "es": "En Múnich termina 1-1 con el Bayern: marca Müller y Drogba empata en el minuto 88. El Chelsea gana 4-3 en los penaltis.",
+    "fr": "À Munich, c’est 1-1 contre le Bayern : Müller marque, Drogba égalise à la 88e. Chelsea s’impose 4-3 aux tirs au but.",
+    "de": "In München endet es 1:1 gegen Bayern: Müller trifft, Drogba gleicht in der 88. Minute aus. Chelsea gewinnt im Elfmeterschießen 4:3."
+   }
+  },
+  {
    "year": 1904,
    "md": "05-21",
    "title": {
@@ -2071,6 +2449,24 @@
    }
   },
   {
+   "year": 1963,
+   "md": "05-22",
+   "title": {
+    "it": "La prima Coppa dei Campioni del Milan",
+    "en": "Milan’s first European Cup",
+    "es": "La primera Copa de Europa del Milan",
+    "fr": "La première Coupe d’Europe du Milan",
+    "de": "Milans erster Europapokal"
+   },
+   "text": {
+    "it": "A Wembley i rossoneri battono 2-1 il Benfica di Eusébio, con una doppietta di José Altafini: è il primo successo italiano.",
+    "en": "At Wembley the Rossoneri beat Eusébio’s Benfica 2-1 with two goals from José Altafini, the first Italian win in the competition.",
+    "es": "En Wembley el Milan vence 2-1 al Benfica de Eusébio con dos goles de José Altafini: es el primer triunfo italiano en la competición.",
+    "fr": "À Wembley, les Rossoneri battent le Benfica d’Eusébio 2-1 avec un doublé de José Altafini : c’est le premier succès italien dans la compétition.",
+    "de": "In Wembley schlägt der AC Mailand Eusébios Benfica durch zwei Tore von José Altafini 2:1, der erste italienische Sieg im Wettbewerb."
+   }
+  },
+  {
    "year": 1954,
    "md": "05-23",
    "title": {
@@ -2086,6 +2482,24 @@
     "es": "En Budapest la gran Hungría de Puskás arrasa a Inglaterra, que sigue siendo su peor derrota histórica.",
     "fr": "À Budapest, la grande Hongrie de Puskás écrase l’Angleterre, qui subit toujours la pire défaite de son histoire.",
     "de": "In Budapest überrollt das große Ungarn um Puskás England, noch immer die höchste Niederlage der Engländer."
+   }
+  },
+  {
+   "year": 2014,
+   "md": "05-24",
+   "title": {
+    "it": "La Décima del Real Madrid",
+    "en": "Real Madrid’s Décima",
+    "es": "La Décima del Real Madrid",
+    "fr": "La Décima du Real Madrid",
+    "de": "Real Madrids Décima"
+   },
+   "text": {
+    "it": "A Lisbona il Real batte 4-1 l’Atlético ai supplementari, dopo il pareggio di Sergio Ramos nel recupero.",
+    "en": "In Lisbon Real beat Atlético 4-1 after extra time, following Sergio Ramos’s stoppage-time equaliser.",
+    "es": "En Lisboa el Real vence 4-1 al Atlético en la prórroga, tras el empate de Sergio Ramos en el descuento.",
+    "fr": "À Lisbonne, le Real bat l’Atlético 4-1 après prolongation, suite à l’égalisation de Sergio Ramos dans les arrêts de jeu.",
+    "de": "In Lisabon schlägt Real Atlético nach Sergio Ramos’ Ausgleich in der Nachspielzeit in der Verlängerung 4:1."
    }
   },
   {
@@ -2161,6 +2575,24 @@
    }
   },
   {
+   "year": 2011,
+   "md": "05-28",
+   "title": {
+    "it": "Il Barcellona vince a Wembley",
+    "en": "Barcelona win at Wembley",
+    "es": "El Barcelona gana en Wembley",
+    "fr": "Barcelone s’impose à Wembley",
+    "de": "Barcelona siegt in Wembley"
+   },
+   "text": {
+    "it": "Il Barça di Guardiola batte 3-1 il Manchester United con gol di Pedro, Messi e Villa: è la sua quarta Coppa dei Campioni.",
+    "en": "Guardiola’s Barça beat Manchester United 3-1 with goals from Pedro, Messi and Villa, their fourth European Cup.",
+    "es": "El Barça de Guardiola vence 3-1 al Manchester United con goles de Pedro, Messi y Villa: es su cuarta Copa de Europa.",
+    "fr": "Le Barça de Guardiola bat Manchester United 3-1 avec des buts de Pedro, Messi et Villa : c’est sa quatrième Coupe d’Europe.",
+    "de": "Guardiolas Barça schlägt Manchester United durch Tore von Pedro, Messi und Villa 3:1, der vierte Europapokal."
+   }
+  },
+  {
    "year": 1968,
    "md": "05-29",
    "title": {
@@ -2212,6 +2644,24 @@
     "es": "En el Olímpico el Liverpool vence a la Roma en los penaltis tras el 1-1 y logra su cuarta Copa de Europa.",
     "fr": "À l’Olimpico, Liverpool bat la Roma aux tirs au but après le 1-1 et remporte sa quatrième Coupe d’Europe.",
     "de": "Im Olimpico schlägt Liverpool die Roma nach dem 1:1 im Elfmeterschießen und holt den vierten Europapokal."
+   }
+  },
+  {
+   "year": 2002,
+   "md": "05-31",
+   "title": {
+    "it": "Senegal-Francia, la sorpresa",
+    "en": "Senegal stun France",
+    "es": "Senegal sorprende a Francia",
+    "fr": "Le Sénégal surprend la France",
+    "de": "Senegal überrascht Frankreich"
+   },
+   "text": {
+    "it": "A Seul il Senegal, al debutto mondiale, batte 1-0 i campioni in carica della Francia con un gol di Papa Bouba Diop.",
+    "en": "In Seoul Senegal, on their World Cup debut, beat reigning champions France 1-0 with a Papa Bouba Diop goal.",
+    "es": "En Seúl Senegal, en su debut mundialista, vence 1-0 a Francia, campeona vigente, con un gol de Papa Bouba Diop.",
+    "fr": "À Séoul, le Sénégal, pour sa première Coupe du monde, bat la France, championne en titre, 1-0 grâce à Papa Bouba Diop.",
+    "de": "In Seoul schlägt Senegal bei seinem WM-Debüt den Weltmeister Frankreich durch ein Tor von Papa Bouba Diop 1:0."
    }
   },
   {
@@ -2665,6 +3115,24 @@
    }
   },
   {
+   "year": 1976,
+   "md": "06-20",
+   "title": {
+    "it": "Nasce il cucchiaio di Panenka",
+    "en": "The Panenka penalty is born",
+    "es": "Nace la Panenka",
+    "fr": "Naissance de la Panenka",
+    "de": "Die Panenka wird erfunden"
+   },
+   "text": {
+    "it": "Nella finale dell’Europeo a Belgrado Cecoslovacchia e Germania Ovest finiscono 2-2; ai rigori decide Panenka con un delicato pallonetto al centro: 5-3.",
+    "en": "In the Euro final in Belgrade Czechoslovakia and West Germany draw 2-2; in the shoot-out Panenka scores the decisive kick with a gentle chip down the middle: 5-3.",
+    "es": "En la final de la Eurocopa en Belgrado Checoslovaquia y Alemania Occidental empatan 2-2; en los penaltis Panenka marca el decisivo con una suave vaselina al centro: 5-3.",
+    "fr": "En finale de l’Euro à Belgrade, Tchécoslovaquie et Allemagne de l’Ouest font 2-2 ; aux tirs au but, Panenka marque le tir décisif d’une délicate louche au centre : 5-3.",
+    "de": "Im EM-Finale in Belgrad trennen sich die Tschechoslowakei und Westdeutschland 2:2; im Elfmeterschießen verwandelt Panenka den entscheidenden Schuss mit einem sanften Heber in die Mitte: 5:3."
+   }
+  },
+  {
    "year": 1970,
    "md": "06-21",
    "title": {
@@ -2734,6 +3202,42 @@
     "es": "Camerún vence 2-1 a Colombia en la prórroga con dos goles de Milla: es la primera selección africana en cuartos de un Mundial.",
     "fr": "Le Cameroun bat la Colombie 2-1 après prolongation avec deux buts de Milla : première équipe africaine en quarts de finale d’une Coupe du monde.",
     "de": "Kamerun schlägt Kolumbien nach Verlängerung 2:1 mit zwei Toren von Milla, die erste afrikanische Mannschaft im WM-Viertelfinale."
+   }
+  },
+  {
+   "year": 1958,
+   "md": "06-24",
+   "title": {
+    "it": "La tripletta di Pelé a 17 anni",
+    "en": "Pelé’s hat-trick at 17",
+    "es": "El triplete de Pelé a los 17",
+    "fr": "Le triplé de Pelé à 17 ans",
+    "de": "Pelés Hattrick mit 17"
+   },
+   "text": {
+    "it": "A Solna il Brasile batte 5-2 la Francia in semifinale: Pelé segna tre gol nel secondo tempo.",
+    "en": "In Solna Brazil beat France 5-2 in the semi-final, with Pelé scoring three second-half goals.",
+    "es": "En Solna Brasil vence 5-2 a Francia en semifinales: Pelé marca tres goles en la segunda parte.",
+    "fr": "À Solna, le Brésil bat la France 5-2 en demi-finale : Pelé marque trois buts en seconde période.",
+    "de": "In Solna schlägt Brasilien Frankreich im Halbfinale 5:2, Pelé erzielt in der zweiten Hälfte drei Tore."
+   }
+  },
+  {
+   "year": 2010,
+   "md": "06-24",
+   "title": {
+    "it": "La Slovacchia elimina l’Italia",
+    "en": "Slovakia knock out Italy",
+    "es": "Eslovaquia elimina a Italia",
+    "fr": "La Slovaquie élimine l’Italie",
+    "de": "Die Slowakei wirft Italien raus"
+   },
+   "text": {
+    "it": "A Johannesburg gli slovacchi vincono 3-2: l’Italia campione del mondo chiude il girone all’ultimo posto, senza vittorie.",
+    "en": "In Johannesburg the Slovaks win 3-2, and world champions Italy finish bottom of their group without a win.",
+    "es": "En Johannesburgo los eslovacos ganan 3-2: la Italia campeona del mundo termina última de su grupo, sin victorias.",
+    "fr": "À Johannesburg, les Slovaques s’imposent 3-2 : l’Italie, championne du monde, termine dernière de son groupe sans victoire.",
+    "de": "In Johannesburg gewinnt die Slowakei 3:2, und Weltmeister Italien wird ohne Sieg Gruppenletzter."
    }
   },
   {

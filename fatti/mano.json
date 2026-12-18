@@ -3403,6 +3403,60 @@
    }
   },
   {
+   "year": 1982,
+   "md": "07-05",
+   "title": {
+    "it": "Italia-Brasile 3-2",
+    "en": "Italy 3-2 Brazil",
+    "es": "Italia 3-2 Brasil",
+    "fr": "Italie 3-2 Brésil",
+    "de": "Italien 3:2 Brasilien"
+   },
+   "text": {
+    "it": "A Barcellona l’Italia elimina il Brasile ai Mondiali con una tripletta di Paolo Rossi e vola in semifinale.",
+    "en": "In Barcelona Italy knock Brazil out of the World Cup with a Paolo Rossi hat-trick and reach the semi-finals.",
+    "es": "En Barcelona Italia elimina a Brasil del Mundial con un triplete de Paolo Rossi y pasa a semifinales.",
+    "fr": "À Barcelone, l’Italie élimine le Brésil du Mondial grâce à un triplé de Paolo Rossi et file en demi-finale.",
+    "de": "In Barcelona wirft Italien Brasilien mit einem Hattrick von Paolo Rossi aus der WM und zieht ins Halbfinale ein."
+   }
+  },
+  {
+   "year": 2015,
+   "md": "07-05",
+   "title": {
+    "it": "Gli USA vincono il Mondiale femminile",
+    "en": "USA win the Women’s World Cup",
+    "es": "EE. UU. gana el Mundial femenino",
+    "fr": "Les États-Unis sacrés champions du monde",
+    "de": "USA gewinnen die Frauen-WM"
+   },
+   "text": {
+    "it": "A Vancouver battono il Giappone 5-2 in finale, terzo titolo. Carli Lloyd segna una tripletta, la prima in una finale femminile.",
+    "en": "In Vancouver they beat Japan 5-2 in the final for a third title. Carli Lloyd scores a hat-trick, the first in a Women’s World Cup final.",
+    "es": "En Vancouver vencen 5-2 a Japón en la final: tercer título. Carli Lloyd marca un triplete, el primero en una final del Mundial femenino.",
+    "fr": "À Vancouver, ils battent le Japon 5-2 en finale : troisième titre. Carli Lloyd signe un triplé, le premier dans une finale de Coupe du monde féminine.",
+    "de": "In Vancouver schlagen sie Japan im Finale 5:2, der dritte Titel. Carli Lloyd erzielt den ersten Hattrick in einem WM-Finale der Frauen."
+   }
+  },
+  {
+   "year": 2010,
+   "md": "07-06",
+   "title": {
+    "it": "L’Olanda in finale",
+    "en": "Netherlands reach the final",
+    "es": "Países Bajos, a la final",
+    "fr": "Les Pays-Bas en finale",
+    "de": "Die Niederlande im Finale"
+   },
+   "text": {
+    "it": "A Città del Capo batte l’Uruguay 3-2 in semifinale, anche grazie a un tiro da lontano di van Bronckhorst: è la terza finale mondiale.",
+    "en": "In Cape Town they beat Uruguay 3-2 in the semi-final, helped by a long-range strike from van Bronckhorst, their third World Cup final.",
+    "es": "En Ciudad del Cabo vence 3-2 a Uruguay en semifinales, con un disparo lejano de van Bronckhorst: es su tercera final mundialista.",
+    "fr": "Au Cap, ils battent l’Uruguay 3-2 en demi-finale, avec une frappe de loin de van Bronckhorst : c’est leur troisième finale mondiale.",
+    "de": "In Kapstadt schlagen sie Uruguay im Halbfinale 3:2, auch dank eines Distanzschusses von van Bronckhorst, das dritte WM-Finale."
+   }
+  },
+  {
    "year": 1974,
    "md": "07-07",
    "title": {
@@ -3673,6 +3727,42 @@
    }
   },
   {
+   "year": 1900,
+   "md": "07-19",
+   "title": {
+    "it": "Nasce lo Sport Club Rio Grande",
+    "en": "Sport Club Rio Grande are founded",
+    "es": "Nace el Sport Club Rio Grande",
+    "fr": "Naissance du Sport Club Rio Grande",
+    "de": "Sport Club Rio Grande wird gegründet"
+   },
+   "text": {
+    "it": "Nella città brasiliana di Rio Grande nasce il club considerato il più antico del Brasile ancora in attività.",
+    "en": "In the Brazilian city of Rio Grande is founded the club regarded as the oldest still active in Brazil.",
+    "es": "En la ciudad brasileña de Rio Grande nace el club considerado el más antiguo de Brasil aún en activo.",
+    "fr": "Dans la ville brésilienne de Rio Grande naît le club considéré comme le plus ancien encore en activité au Brésil.",
+    "de": "In der brasilianischen Stadt Rio Grande entsteht der Klub, der als ältester noch aktiver Brasiliens gilt."
+   }
+  },
+  {
+   "year": 1908,
+   "md": "07-19",
+   "title": {
+    "it": "Nasce il futuro Feyenoord",
+    "en": "The future Feyenoord is born",
+    "es": "Nace el futuro Feyenoord",
+    "fr": "Naissance du futur Feyenoord",
+    "de": "Der spätere Feyenoord entsteht"
+   },
+   "text": {
+    "it": "In un caffè di Rotterdam quattro giovani fondano il Wilhelmina, che dal 1912 si chiamerà Feijenoord.",
+    "en": "In a Rotterdam café four young men found Wilhelmina, which from 1912 will be called Feijenoord.",
+    "es": "En un café de Róterdam cuatro jóvenes fundan el Wilhelmina, que desde 1912 se llamará Feijenoord.",
+    "fr": "Dans un café de Rotterdam, quatre jeunes fondent le Wilhelmina, qui s’appellera Feijenoord à partir de 1912.",
+    "de": "In einem Rotterdamer Café gründen vier junge Männer Wilhelmina, ab 1912 Feijenoord genannt."
+   }
+  },
+  {
    "year": 1966,
    "md": "07-19",
    "title": {
@@ -3688,6 +3778,150 @@
     "es": "En Middlesbrough, con un gol de Pak Doo-ik, Corea del Norte elimina a la Azzurra y llega a cuartos de final.",
     "fr": "À Middlesbrough, un but de Pak Doo-ik envoie la Corée du Nord devant l’Italie et en quarts de finale.",
     "de": "In Middlesbrough wirft Nordkorea durch ein Tor von Pak Doo-ik die Italiener raus und erreicht das Viertelfinale."
+   }
+  },
+  {
+   "year": 1871,
+   "md": "07-20",
+   "title": {
+    "it": "Si propone la FA Cup",
+    "en": "The FA Cup is proposed",
+    "es": "Se propone la FA Cup",
+    "fr": "La FA Cup est proposée",
+    "de": "Der FA Cup wird vorgeschlagen"
+   },
+   "text": {
+    "it": "Il segretario della Football Association Charles Alcock propone una competizione a eliminazione diretta: nascerà la più antica coppa nazionale.",
+    "en": "Football Association secretary Charles Alcock proposes a knockout competition; it will become the world’s oldest national cup.",
+    "es": "El secretario de la Football Association, Charles Alcock, propone una competición de eliminatorias: nacerá la copa nacional más antigua.",
+    "fr": "Le secrétaire de la Football Association, Charles Alcock, propose une compétition à élimination directe : ce sera la plus ancienne coupe nationale.",
+    "de": "Der Sekretär der Football Association, Charles Alcock, schlägt einen K.-o.-Wettbewerb vor: Es wird der älteste nationale Pokal."
+   }
+  },
+  {
+   "year": 1914,
+   "md": "07-21",
+   "title": {
+    "it": "La prima partita del Brasile",
+    "en": "Brazil’s first match",
+    "es": "El primer partido de Brasil",
+    "fr": "Le premier match du Brésil",
+    "de": "Brasiliens erstes Länderspiel"
+   },
+   "text": {
+    "it": "Alle Laranjeiras il Brasile batte 2-0 l’Exeter City, con gol di Oswaldo Gomes e Osman.",
+    "en": "At Laranjeiras Brazil beat Exeter City 2-0, with goals from Oswaldo Gomes and Osman.",
+    "es": "En Laranjeiras Brasil vence 2-0 al Exeter City, con goles de Oswaldo Gomes y Osman.",
+    "fr": "Aux Laranjeiras, le Brésil bat Exeter City 2-0, avec des buts d’Oswaldo Gomes et d’Osman.",
+    "de": "In Laranjeiras schlägt Brasilien Exeter City durch Tore von Oswaldo Gomes und Osman 2:0."
+   }
+  },
+  {
+   "year": 2006,
+   "md": "07-22",
+   "title": {
+    "it": "La prima all’Emirates",
+    "en": "The first match at the Emirates",
+    "es": "El estreno del Emirates",
+    "fr": "Premier match à l’Emirates",
+    "de": "Das erste Spiel im Emirates"
+   },
+   "text": {
+    "it": "L’Arsenal inaugura il nuovo stadio con la partita d’addio di Dennis Bergkamp: 2-1 all’Ajax.",
+    "en": "Arsenal open their new stadium with Dennis Bergkamp’s testimonial: a 2-1 win over Ajax.",
+    "es": "El Arsenal inaugura su nuevo estadio con el homenaje a Dennis Bergkamp: 2-1 al Ajax.",
+    "fr": "Arsenal inaugure son nouveau stade avec le jubilé de Dennis Bergkamp : 2-1 contre l’Ajax.",
+    "de": "Arsenal eröffnet das neue Stadion mit Dennis Bergkamps Abschiedsspiel: 2:1 gegen Ajax."
+   }
+  },
+  {
+   "year": 1966,
+   "md": "07-23",
+   "title": {
+    "it": "Hurst elimina l’Argentina",
+    "en": "Hurst knocks out Argentina",
+    "es": "Hurst elimina a Argentina",
+    "fr": "Hurst élimine l’Argentine",
+    "de": "Hurst wirft Argentinien raus"
+   },
+   "text": {
+    "it": "Nei quarti a Wembley l’Inghilterra vince 1-0 con un colpo di testa di Geoff Hurst, schierato al posto di Greaves infortunato.",
+    "en": "In the Wembley quarter-final England win 1-0 with a Geoff Hurst header, picked in place of the injured Greaves.",
+    "es": "En los cuartos en Wembley Inglaterra gana 1-0 con un cabezazo de Geoff Hurst, que juega en lugar del lesionado Greaves.",
+    "fr": "En quart de finale à Wembley, l’Angleterre gagne 1-0 sur une tête de Geoff Hurst, titulaire à la place de Greaves blessé.",
+    "de": "Im Viertelfinale in Wembley gewinnt England 1:0 durch ein Kopfballtor von Geoff Hurst, der für den verletzten Greaves spielt."
+   }
+  },
+  {
+   "year": 2011,
+   "md": "07-24",
+   "title": {
+    "it": "L’Uruguay vince la Copa América",
+    "en": "Uruguay win the Copa América",
+    "es": "Uruguay gana la Copa América",
+    "fr": "L’Uruguay remporte la Copa América",
+    "de": "Uruguay gewinnt die Copa América"
+   },
+   "text": {
+    "it": "Al Monumental di Buenos Aires la Celeste batte 3-0 il Paraguay con Suárez e una doppietta di Forlán: quindicesimo titolo, record.",
+    "en": "At Buenos Aires’s Monumental La Celeste beat Paraguay 3-0 with Suárez and a Forlán double, a record fifteenth title.",
+    "es": "En el Monumental de Buenos Aires la Celeste vence 3-0 a Paraguay con Suárez y un doblete de Forlán: decimoquinto título, récord.",
+    "fr": "Au Monumental de Buenos Aires, la Celeste bat le Paraguay 3-0 avec Suárez et un doublé de Forlán : quinzième titre, record.",
+    "de": "Im Monumental von Buenos Aires schlägt die Celeste Paraguay durch Suárez und einen Doppelpack von Forlán 3:0, der 15. Titel und Rekord."
+   }
+  },
+  {
+   "year": 1902,
+   "md": "07-25",
+   "title": {
+    "it": "Nasce il Club Olimpia",
+    "en": "Club Olimpia are founded",
+    "es": "Nace el Club Olimpia",
+    "fr": "Naissance du Club Olimpia",
+    "de": "Club Olimpia wird gegründet"
+   },
+   "text": {
+    "it": "Ad Asunción un gruppo di giovani guidato da William Paats fonda il club più antico del Paraguay.",
+    "en": "In Asunción a group of young men led by William Paats found Paraguay’s oldest club.",
+    "es": "En Asunción un grupo de jóvenes liderado por William Paats funda el club más antiguo de Paraguay.",
+    "fr": "À Asunción, un groupe de jeunes mené par William Paats fonde le plus ancien club du Paraguay.",
+    "de": "In Asunción gründet eine Gruppe junger Männer um William Paats den ältesten Klub Paraguays."
+   }
+  },
+  {
+   "year": 2025,
+   "md": "07-27",
+   "title": {
+    "it": "L’Inghilterra bissa l’Europeo",
+    "en": "England retain the Euros",
+    "es": "Inglaterra repite en la Eurocopa",
+    "fr": "L’Angleterre double la mise à l’Euro",
+    "de": "England verteidigt den EM-Titel"
+   },
+   "text": {
+    "it": "A Basilea le Lionesses pareggiano 1-1 con la Spagna e vincono 3-1 ai rigori, con Chloe Kelly decisiva.",
+    "en": "In Basel the Lionesses draw 1-1 with Spain and win 3-1 on penalties, with Chloe Kelly scoring the decisive kick.",
+    "es": "En Basilea las Lionesses empatan 1-1 con España y ganan 3-1 en los penaltis, con Chloe Kelly decisiva.",
+    "fr": "À Bâle, les Lionesses font 1-1 contre l’Espagne et s’imposent 3-1 aux tirs au but, avec un penalty décisif de Chloe Kelly.",
+    "de": "In Basel spielen die Lionesses 1:1 gegen Spanien und gewinnen 3:1 im Elfmeterschießen, mit Chloe Kelly als Matchwinnerin."
+   }
+  },
+  {
+   "year": 2013,
+   "md": "07-28",
+   "title": {
+    "it": "La sesta Euro di fila della Germania",
+    "en": "Germany’s sixth Euro in a row",
+    "es": "El sexto Europeo seguido de Alemania",
+    "fr": "Le sixième Euro de suite de l’Allemagne",
+    "de": "Deutschlands sechste EM in Folge"
+   },
+   "text": {
+    "it": "A Solna la Germania batte 1-0 la Norvegia con un gol di Anja Mittag; Nadine Angerer para due rigori.",
+    "en": "In Solna Germany beat Norway 1-0 with an Anja Mittag goal; Nadine Angerer saves two penalties.",
+    "es": "En Solna Alemania vence 1-0 a Noruega con un gol de Anja Mittag; Nadine Angerer detiene dos penaltis.",
+    "fr": "À Solna, l’Allemagne bat la Norvège 1-0 grâce à Anja Mittag ; Nadine Angerer arrête deux penalties.",
+    "de": "In Solna schlägt Deutschland Norwegen durch ein Tor von Anja Mittag 1:0; Nadine Angerer hält zwei Elfmeter."
    }
   },
   {
@@ -3799,6 +4033,78 @@
    }
   },
   {
+   "year": 1970,
+   "md": "08-05",
+   "title": {
+    "it": "La prima serie di rigori in Inghilterra",
+    "en": "England’s first penalty shoot-out",
+    "es": "La primera tanda de penaltis en Inglaterra",
+    "fr": "La première séance de tirs au but en Angleterre",
+    "de": "Das erste Elfmeterschießen in England"
+   },
+   "text": {
+    "it": "In Hull City-Manchester United di Watney Cup, finita 1-1, la qualificazione si decide ai calci di rigore: è la prima volta in una competizione inglese.",
+    "en": "In the Watney Cup tie Hull City v Manchester United, ending 1-1, penalties decide who goes through, a first in English competition.",
+    "es": "En el Hull City-Manchester United de la Watney Cup, 1-1, la clasificación se decide desde los once metros: es la primera vez en una competición inglesa.",
+    "fr": "Lors de Hull City-Manchester United en Watney Cup, 1-1, la qualification se joue aux tirs au but : une première dans une compétition anglaise.",
+    "de": "Im Watney-Cup-Spiel Hull City gegen Manchester United (1:1) entscheidet ein Elfmeterschießen, ein Novum in einem englischen Wettbewerb."
+   }
+  },
+  {
+   "year": 1875,
+   "md": "08-06",
+   "title": {
+    "it": "Nasce l’Hibernian",
+    "en": "Hibernian are founded",
+    "es": "Nace el Hibernian",
+    "fr": "Naissance de l’Hibernian",
+    "de": "Hibernian wird gegründet"
+   },
+   "text": {
+    "it": "A Edimburgo membri della comunità irlandese della città fondano l’Hibernian, club storico del calcio scozzese.",
+    "en": "In Edinburgh members of the city’s Irish community found Hibernian, a historic club of Scottish football.",
+    "es": "En Edimburgo miembros de la comunidad irlandesa de la ciudad fundan el Hibernian, club histórico del fútbol escocés.",
+    "fr": "À Édimbourg, des membres de la communauté irlandaise de la ville fondent l’Hibernian, club historique du football écossais.",
+    "de": "In Edinburgh gründen Mitglieder der irischen Gemeinde den Hibernian, einen traditionsreichen Klub des schottischen Fußballs."
+   }
+  },
+  {
+   "year": 1924,
+   "md": "08-07",
+   "title": {
+    "it": "Nasce l’Universitario",
+    "en": "Universitario are founded",
+    "es": "Nace el Universitario",
+    "fr": "Naissance de l’Universitario",
+    "de": "Universitario wird gegründet"
+   },
+   "text": {
+    "it": "A Lima un gruppo di studenti fonda la società che dal 1931 si chiamerà Universitario de Deportes.",
+    "en": "In Lima a group of students found the club that from 1931 will be called Universitario de Deportes.",
+    "es": "En Lima un grupo de estudiantes funda el club que desde 1931 se llamará Universitario de Deportes.",
+    "fr": "À Lima, un groupe d’étudiants fonde le club qui s’appellera Universitario de Deportes à partir de 1931.",
+    "de": "In Lima gründet eine Gruppe von Studenten den Klub, der ab 1931 Universitario de Deportes heißt."
+   }
+  },
+  {
+   "year": 1987,
+   "md": "08-08",
+   "title": {
+    "it": "Il centenario della Football League",
+    "en": "The Football League centenary",
+    "es": "El centenario de la Football League",
+    "fr": "Le centenaire de la Football League",
+    "de": "100 Jahre Football League"
+   },
+   "text": {
+    "it": "A Wembley una selezione della Football League batte 3-0 una squadra del resto del mondo per festeggiare i cento anni della lega.",
+    "en": "At Wembley a Football League XI beat a Rest of the World side 3-0 to celebrate the league’s hundredth birthday.",
+    "es": "En Wembley una selección de la Football League vence 3-0 a un combinado del resto del mundo para celebrar los cien años de la liga.",
+    "fr": "À Wembley, une sélection de la Football League bat une équipe du reste du monde 3-0 pour fêter les cent ans de la ligue.",
+    "de": "In Wembley schlägt eine Auswahl der Football League ein Team des Rests der Welt 3:0, zum hundertjährigen Bestehen der Liga."
+   }
+  },
+  {
    "year": 1942,
    "md": "08-09",
    "title": {
@@ -3853,6 +4159,24 @@
    }
   },
   {
+   "year": 1971,
+   "md": "08-14",
+   "title": {
+    "it": "Keegan debutta e segna",
+    "en": "Keegan debuts and scores",
+    "es": "Keegan debuta y marca",
+    "fr": "Keegan débute et marque",
+    "de": "Keegan debütiert und trifft"
+   },
+   "text": {
+    "it": "Alla prima giornata il Liverpool batte 3-1 il Nottingham Forest: Kevin Keegan, appena arrivato dallo Scunthorpe, segna dopo dodici minuti.",
+    "en": "On the opening day Liverpool beat Nottingham Forest 3-1: Kevin Keegan, newly arrived from Scunthorpe, scores after twelve minutes.",
+    "es": "En la primera jornada el Liverpool vence 3-1 al Nottingham Forest: Kevin Keegan, recién llegado del Scunthorpe, marca a los doce minutos.",
+    "fr": "Dès la première journée, Liverpool bat Nottingham Forest 3-1 : Kevin Keegan, arrivé de Scunthorpe, marque au bout de douze minutes.",
+    "de": "Am ersten Spieltag schlägt Liverpool Nottingham Forest 3:1: Kevin Keegan, frisch von Scunthorpe gekommen, trifft nach zwölf Minuten."
+   }
+  },
+  {
    "year": 1992,
    "md": "08-15",
    "title": {
@@ -3868,6 +4192,60 @@
     "es": "Arranca la nueva Premier League: el primer gol lo marca Brian Deane, del Sheffield United, ante el Manchester United.",
     "fr": "La nouvelle Premier League démarre : le premier but est marqué par Brian Deane, de Sheffield United, contre Manchester United.",
     "de": "Die neue Premier League startet: Das erste Tor erzielt Brian Deane von Sheffield United gegen Manchester United."
+   }
+  },
+  {
+   "year": 1890,
+   "md": "08-16",
+   "title": {
+    "it": "Parte la Scottish League",
+    "en": "The Scottish League kicks off",
+    "es": "Arranca la Scottish League",
+    "fr": "Coup d’envoi de la Scottish League",
+    "de": "Die Scottish League startet"
+   },
+   "text": {
+    "it": "Al via del primo campionato scozzese si giocano quattro partite, tra cui Cambuslang-Vale of Leven 8-2 e Rangers-Hearts 5-2.",
+    "en": "Four matches open the first Scottish league season, including Cambuslang 8-2 Vale of Leven and Rangers 5-2 Hearts.",
+    "es": "En el inicio del primer campeonato escocés se juegan cuatro partidos, entre ellos Cambuslang 8-2 Vale of Leven y Rangers 5-2 Hearts.",
+    "fr": "Quatre matchs ouvrent la première saison du championnat écossais, dont Cambuslang 8-2 Vale of Leven et Rangers 5-2 Hearts.",
+    "de": "Vier Spiele eröffnen die erste schottische Ligasaison, darunter Cambuslang 8:2 Vale of Leven und Rangers 5:2 Hearts."
+   }
+  },
+  {
+   "year": 1964,
+   "md": "08-17",
+   "title": {
+    "it": "Il debutto europeo del Liverpool",
+    "en": "Liverpool’s European debut",
+    "es": "El debut europeo del Liverpool",
+    "fr": "Les débuts européens de Liverpool",
+    "de": "Liverpools Europapokal-Debüt"
+   },
+   "text": {
+    "it": "A Reykjavík la squadra di Shankly batte 5-0 il KR nel turno preliminare di Coppa dei Campioni.",
+    "en": "In Reykjavík Shankly’s side beat KR 5-0 in the European Cup preliminary round.",
+    "es": "En Reikiavik el equipo de Shankly vence 5-0 al KR en la ronda previa de la Copa de Europa.",
+    "fr": "À Reykjavik, l’équipe de Shankly bat le KR 5-0 au tour préliminaire de la Coupe d’Europe.",
+    "de": "In Reykjavík schlägt Shankly’s Team KR in der Vorrunde des Europapokals der Landesmeister 5:0."
+   }
+  },
+  {
+   "year": 1985,
+   "md": "08-18",
+   "title": {
+    "it": "La prima partita delle USA femminili",
+    "en": "The US women’s first match",
+    "es": "El primer partido de la selección femenina de EE. UU.",
+    "fr": "Le premier match des Américaines",
+    "de": "Das erste Spiel der US-Frauen"
+   },
+   "text": {
+    "it": "A Jesolo, al torneo Mundialito, la nazionale statunitense debutta e perde 1-0 con l’Italia.",
+    "en": "In Jesolo, at the Mundialito tournament, the US national team make their debut and lose 1-0 to Italy.",
+    "es": "En Jesolo, en el torneo Mundialito, la selección estadounidense debuta y pierde 1-0 con Italia.",
+    "fr": "À Jesolo, lors du tournoi Mundialito, la sélection américaine fait ses débuts et s’incline 1-0 face à l’Italie.",
+    "de": "In Jesolo debütiert die US-Nationalelf beim Mundialito-Turnier und verliert 0:1 gegen Italien."
    }
   },
   {
@@ -3925,6 +4303,24 @@
    }
   },
   {
+   "year": 1995,
+   "md": "08-26",
+   "title": {
+    "it": "Si inaugura il Riverside",
+    "en": "The Riverside opens",
+    "es": "Se inaugura el Riverside",
+    "fr": "Inauguration du Riverside",
+    "de": "Das Riverside wird eröffnet"
+   },
+   "text": {
+    "it": "Nella prima partita nel nuovo stadio il Middlesbrough batte 2-0 il Chelsea; Craig Hignett segna il primo gol.",
+    "en": "In the first match at the new stadium Middlesbrough beat Chelsea 2-0, with Craig Hignett scoring the first goal.",
+    "es": "En el primer partido en el nuevo estadio el Middlesbrough vence 2-0 al Chelsea; Craig Hignett marca el primer gol.",
+    "fr": "Lors du premier match dans le nouveau stade, Middlesbrough bat Chelsea 2-0 ; Craig Hignett marque le premier but.",
+    "de": "Im ersten Spiel im neuen Stadion schlägt Middlesbrough Chelsea 2:0; Craig Hignett erzielt das erste Tor."
+   }
+  },
+  {
    "year": 1994,
    "md": "08-28",
    "title": {
@@ -3976,6 +4372,24 @@
     "es": "El Arsenal vence al Liverpool en los penaltis en Wembley: Aubameyang marca el decisivo en un estadio vacío por la pandemia.",
     "fr": "Arsenal bat Liverpool aux tirs au but à Wembley : Aubameyang marque le tir décisif dans un stade vide à cause de la pandémie.",
     "de": "Arsenal schlägt Liverpool in Wembley im Elfmeterschießen, Aubameyang verwandelt den entscheidenden Schuss im pandemiebedingt leeren Stadion."
+   }
+  },
+  {
+   "year": 1924,
+   "md": "08-30",
+   "title": {
+    "it": "La prima a Selhurst Park",
+    "en": "The first match at Selhurst Park",
+    "es": "El estreno de Selhurst Park",
+    "fr": "Premier match à Selhurst Park",
+    "de": "Das erste Spiel in Selhurst Park"
+   },
+   "text": {
+    "it": "Il Crystal Palace inaugura il nuovo stadio contro lo Sheffield Wednesday: comincia la storia della casa delle Eagles.",
+    "en": "Crystal Palace open their new ground against Sheffield Wednesday, the start of the Eagles’ long history there.",
+    "es": "El Crystal Palace inaugura su nuevo estadio ante el Sheffield Wednesday: empieza la historia de la casa de las Eagles.",
+    "fr": "Crystal Palace inaugure son nouveau stade face à Sheffield Wednesday : commence l’histoire de la maison des Eagles.",
+    "de": "Crystal Palace eröffnet sein neues Stadion gegen Sheffield Wednesday, der Beginn der langen Geschichte der Eagles dort."
    }
   },
   {
@@ -4051,6 +4465,42 @@
    }
   },
   {
+   "year": 1893,
+   "md": "09-02",
+   "title": {
+    "it": "Liverpool e Arsenal in Football League",
+    "en": "Liverpool and Arsenal join the Football League",
+    "es": "Liverpool y Arsenal en la Football League",
+    "fr": "Liverpool et Arsenal en Football League",
+    "de": "Liverpool und Arsenal in der Football League"
+   },
+   "text": {
+    "it": "Il Liverpool batte 2-0 il Middlesbrough Ironopolis in Second Division; il Woolwich Arsenal pareggia 2-2 con il Newcastle.",
+    "en": "Liverpool beat Middlesbrough Ironopolis 2-0 in the Second Division; Woolwich Arsenal draw 2-2 with Newcastle.",
+    "es": "El Liverpool vence 2-0 al Middlesbrough Ironopolis en Segunda; el Woolwich Arsenal empata 2-2 con el Newcastle.",
+    "fr": "Liverpool bat Middlesbrough Ironopolis 2-0 en Second Division ; Woolwich Arsenal fait 2-2 contre Newcastle.",
+    "de": "Liverpool schlägt Middlesbrough Ironopolis in der Second Division 2:0; Woolwich Arsenal spielt 2:2 gegen Newcastle."
+   }
+  },
+  {
+   "year": 1913,
+   "md": "09-02",
+   "title": {
+    "it": "Nasce Bill Shankly",
+    "en": "Bill Shankly is born",
+    "es": "Nace Bill Shankly",
+    "fr": "Naissance de Bill Shankly",
+    "de": "Bill Shankly wird geboren"
+   },
+   "text": {
+    "it": "Nasce l’allenatore scozzese che riporterà il Liverpool in First Division e getterà le basi dei suoi anni d’oro.",
+    "en": "The Scottish manager who will take Liverpool back to the top flight and lay the foundations of its golden years is born.",
+    "es": "Nace el entrenador escocés que devolverá al Liverpool a Primera y sentará las bases de sus años dorados.",
+    "fr": "Naît l’entraîneur écossais qui ramènera Liverpool en première division et posera les bases de ses années dorées.",
+    "de": "Der schottische Trainer, der Liverpool zurück in die erste Liga führt und den Grundstein für die goldenen Jahre legt, kommt zur Welt."
+   }
+  },
+  {
    "year": 1892,
    "md": "09-03",
    "title": {
@@ -4066,6 +4516,24 @@
     "es": "El futuro Manchester United debuta en la Football League y pierde 4-3 ante el Blackburn.",
     "fr": "Le futur Manchester United débute en Football League et s’incline 4-3 contre Blackburn.",
     "de": "Der spätere Manchester United debütiert in der Football League und verliert 3:4 gegen Blackburn."
+   }
+  },
+  {
+   "year": 1950,
+   "md": "09-03",
+   "title": {
+    "it": "Inaugurato lo stadio del Racing",
+    "en": "Racing’s new stadium opens",
+    "es": "Se inaugura el estadio de Racing",
+    "fr": "Inauguration du stade du Racing",
+    "de": "Racings neues Stadion wird eröffnet"
+   },
+   "text": {
+    "it": "Ad Avellaneda il Racing batte 1-0 il Vélez Sarsfield, gol di Llamil Simes, nel nuovo stadio Presidente Perón.",
+    "en": "In Avellaneda Racing beat Vélez Sarsfield 1-0, a Llamil Simes goal, in the new Presidente Perón stadium.",
+    "es": "En Avellaneda Racing vence 1-0 a Vélez Sarsfield, gol de Llamil Simes, en el nuevo estadio Presidente Perón.",
+    "fr": "À Avellaneda, le Racing bat Vélez Sarsfield 1-0, but de Llamil Simes, dans le nouveau stade Presidente Perón.",
+    "de": "In Avellaneda schlägt Racing Vélez Sarsfield durch ein Tor von Llamil Simes 1:0 im neuen Estadio Presidente Perón."
    }
   },
   {
@@ -4141,6 +4609,24 @@
    }
   },
   {
+   "year": 1956,
+   "md": "09-07",
+   "title": {
+    "it": "Pelé debutta con il Santos",
+    "en": "Pelé makes his Santos debut",
+    "es": "Pelé debuta con el Santos",
+    "fr": "Pelé débute avec Santos",
+    "de": "Pelé debütiert für Santos"
+   },
+   "text": {
+    "it": "A meno di 16 anni Pelé gioca la prima partita con la prima squadra e segna nel 7-1.",
+    "en": "Not yet 16, Pelé plays his first senior match for Santos and scores in a 7-1 win.",
+    "es": "Con menos de 16 años Pelé juega su primer partido con el primer equipo del Santos y marca en el 7-1.",
+    "fr": "À moins de 16 ans, Pelé joue son premier match avec l’équipe première de Santos et marque dans la victoire 7-1.",
+    "de": "Mit noch nicht 16 Jahren bestreitet Pelé sein erstes Spiel für Santos und trifft beim 7:1."
+   }
+  },
+  {
    "year": 1888,
    "md": "09-08",
    "title": {
@@ -4156,6 +4642,24 @@
     "es": "En Inglaterra comienza la Football League, la primera liga profesional, con 12 clubes. El Preston North End la gana sin perder ningún partido.",
     "fr": "En Angleterre débute la Football League, le premier championnat professionnel, avec 12 clubs. Preston North End le remporte sans perdre un match.",
     "de": "In England beginnt die Football League, die erste Profiliga, mit 12 Vereinen. Preston North End gewinnt sie ohne eine einzige Niederlage."
+   }
+  },
+  {
+   "year": 1965,
+   "md": "09-08",
+   "title": {
+    "it": "Inter-Independiente a San Siro",
+    "en": "Inter v Independiente at San Siro",
+    "es": "Inter-Independiente en San Siro",
+    "fr": "Inter-Independiente à San Siro",
+    "de": "Inter gegen Independiente im San Siro"
+   },
+   "text": {
+    "it": "Nell’andata della finale di Coppa Intercontinentale l’Inter batte 3-0 l’Independiente.",
+    "en": "In the first leg of the Intercontinental Cup final Inter beat Independiente 3-0.",
+    "es": "En la ida de la final de la Copa Intercontinental el Inter vence 3-0 al Independiente.",
+    "fr": "À l’aller de la finale de la Coupe intercontinentale, l’Inter bat l’Independiente 3-0.",
+    "de": "Im Hinspiel des Weltpokalfinals schlägt Inter Independiente 3:0."
    }
   },
   {
@@ -4213,6 +4717,42 @@
    }
   },
   {
+   "year": 1885,
+   "md": "09-12",
+   "title": {
+    "it": "Arbroath-Bon Accord 36-0",
+    "en": "Arbroath 36-0 Bon Accord",
+    "es": "Arbroath 36-0 Bon Accord",
+    "fr": "Arbroath 36-0 Bon Accord",
+    "de": "Arbroath 36:0 Bon Accord"
+   },
+   "text": {
+    "it": "In Scottish Cup l’Arbroath vince 36-0: John Petrie segna 13 gol, record ancora oggi legato alla competizione.",
+    "en": "In the Scottish Cup Arbroath win 36-0, with John Petrie scoring 13, a record still tied to the competition.",
+    "es": "En la Copa de Escocia el Arbroath gana 36-0: John Petrie marca 13 goles, récord que sigue vinculado a la competición.",
+    "fr": "En Coupe d’Écosse, Arbroath s’impose 36-0 : John Petrie marque 13 buts, un record toujours attaché à la compétition.",
+    "de": "Im Scottish Cup gewinnt Arbroath 36:0, John Petrie erzielt 13 Tore, ein bis heute mit dem Wettbewerb verbundener Rekord."
+   }
+  },
+  {
+   "year": 1937,
+   "md": "09-16",
+   "title": {
+    "it": "Il calcio in televisione",
+    "en": "Football on television",
+    "es": "El fútbol en la televisión",
+    "fr": "Le football à la télévision",
+    "de": "Fußball im Fernsehen"
+   },
+   "text": {
+    "it": "La BBC trasmette una partita sperimentale tra Arsenal e Arsenal Reserves con il sistema di John Logie Baird.",
+    "en": "The BBC broadcasts an experimental match between Arsenal and Arsenal Reserves using John Logie Baird’s system.",
+    "es": "La BBC emite un partido experimental entre el Arsenal y el Arsenal Reserves con el sistema de John Logie Baird.",
+    "fr": "La BBC diffuse un match expérimental entre Arsenal et Arsenal Reserves avec le système de John Logie Baird.",
+    "de": "Die BBC überträgt ein Testspiel zwischen Arsenal und Arsenal Reserves mit dem System von John Logie Baird."
+   }
+  },
+  {
    "year": 1974,
    "md": "09-17",
    "title": {
@@ -4264,6 +4804,60 @@
     "es": "En Milán se abre el estadio impulsado por Piero Pirelli: en el derbi amistoso el Inter gana 6-3 al Milan.",
     "fr": "À Milan ouvre le stade voulu par Piero Pirelli : lors du derby amical, l’Inter bat le Milan 6-3.",
     "de": "In Mailand öffnet das von Piero Pirelli gewollte Stadion: Im Freundschaftsderby schlägt Inter den AC Mailand 6:3."
+   }
+  },
+  {
+   "year": 1953,
+   "md": "09-23",
+   "title": {
+    "it": "Debutta Di Stéfano",
+    "en": "Di Stéfano makes his debut",
+    "es": "Debuta Di Stéfano",
+    "fr": "Débuts de Di Stéfano",
+    "de": "Di Stéfano debütiert"
+   },
+   "text": {
+    "it": "L’attaccante argentino gioca la prima partita con il Real Madrid in un’amichevole contro il Nancy.",
+    "en": "The Argentine forward plays his first match for Real Madrid in a friendly against Nancy.",
+    "es": "El delantero argentino juega su primer partido con el Real Madrid en un amistoso ante el Nancy.",
+    "fr": "L’attaquant argentin joue son premier match avec le Real Madrid lors d’un amical contre Nancy.",
+    "de": "Der argentinische Stürmer bestreitet sein erstes Spiel für Real Madrid in einem Freundschaftsspiel gegen Nancy."
+   }
+  },
+  {
+   "year": 1957,
+   "md": "09-24",
+   "title": {
+    "it": "Si inaugura il Camp Nou",
+    "en": "The Camp Nou opens",
+    "es": "Se inaugura el Camp Nou",
+    "fr": "Inauguration du Camp Nou",
+    "de": "Das Camp Nou wird eröffnet"
+   },
+   "text": {
+    "it": "Il Barcellona batte 4-2 una selezione di Varsavia nell’amichevole inaugurale; Eulogio Martínez segna il primo gol.",
+    "en": "Barcelona beat a Warsaw XI 4-2 in the opening friendly, with Eulogio Martínez scoring the first goal.",
+    "es": "El Barcelona vence 4-2 a una selección de Varsovia en el amistoso inaugural; Eulogio Martínez marca el primer gol.",
+    "fr": "Barcelone bat une sélection de Varsovie 4-2 lors du match amical inaugural ; Eulogio Martínez marque le premier but.",
+    "de": "Barcelona schlägt im Eröffnungsspiel eine Warschauer Auswahl 4:2, Eulogio Martínez erzielt das erste Tor."
+   }
+  },
+  {
+   "year": 1891,
+   "md": "09-28",
+   "title": {
+    "it": "Nasce il CURCC",
+    "en": "The CURCC is founded",
+    "es": "Nace el CURCC",
+    "fr": "Naissance du CURCC",
+    "de": "Der CURCC wird gegründet"
+   },
+   "text": {
+    "it": "A Montevideo, tra i ferrovieri britannici, nasce il Central Uruguay Railway Cricket Club, considerato l’antenato del Peñarol.",
+    "en": "In Montevideo, among British railway workers, the Central Uruguay Railway Cricket Club is founded, regarded as Peñarol’s ancestor.",
+    "es": "En Montevideo, entre los ferroviarios británicos, nace el Central Uruguay Railway Cricket Club, considerado el antecesor del Peñarol.",
+    "fr": "À Montevideo, parmi les cheminots britanniques, naît le Central Uruguay Railway Cricket Club, considéré comme l’ancêtre de Peñarol.",
+    "de": "In Montevideo entsteht unter britischen Eisenbahnern der Central Uruguay Railway Cricket Club, der als Vorläufer von Peñarol gilt."
    }
   },
   {
